@@ -2,58 +2,58 @@
   {
     "name": "fred_ext.treasury_curve",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-30",
     "gap_days": null,
-    "detail": "6609 observations"
+    "detail": "6610 observations"
   },
   {
     "name": "fred_ext.moodys",
     "available": true,
-    "as_of": "2026-10-01",
+    "as_of": "2026-11-01",
     "gap_days": null,
-    "detail": "1294 observations"
+    "detail": "1295 observations"
   },
   {
     "name": "fred_ext.tips",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-30",
     "gap_days": null,
-    "detail": "6237 observations"
+    "detail": "6238 observations"
   },
   {
     "name": "fred_ext.macro_anchors",
     "available": true,
-    "as_of": "2026-10-01",
+    "as_of": "2026-11-01",
     "gap_days": null,
-    "detail": "868 observations"
+    "detail": "869 observations"
   },
   {
     "name": "fred_ext.regional_credit",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "gap_days": null,
-    "detail": "792 observations"
+    "detail": "793 observations"
   },
   {
     "name": "fred_ext.global_sovereign",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-30",
     "gap_days": null,
-    "detail": "16934 observations"
+    "detail": "16935 observations"
   },
   {
     "name": "fred_ext.em_sector_credit",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "gap_days": null,
-    "detail": "792 observations"
+    "detail": "793 observations"
   },
   {
     "name": "fred_ext.inflation",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-30",
     "gap_days": null,
-    "detail": "6237 observations"
+    "detail": "6238 observations"
   },
   {
     "name": "treasury_api.auctions",
@@ -79,16 +79,16 @@
   {
     "name": "ecb.corp_yields",
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "gap_days": null,
-    "detail": "5684 observations"
+    "detail": "5686 observations"
   },
   {
     "name": "world_bank.debt",
-    "available": false,
+    "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=60)"
+    "detail": "4256 observations"
   },
   {
     "name": "world_bank.credit_gap_proxy",
@@ -107,30 +107,30 @@
   {
     "name": "bcb.selic",
     "available": true,
-    "as_of": "2026-11-01",
+    "as_of": "2026-12-01",
     "gap_days": null,
     "detail": "1 observations"
   },
   {
     "name": "yf_futures.panel",
     "available": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "2244 observations"
+    "detail": "2245 observations"
   },
   {
     "name": "yf_options.snapshot",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'ANGL', 'as_of': '2026-12-01', 'expiry': '2027-01-15', 'underlying': 27.11, 'atm_strike': 28.0, 'atm_iv': 0."
+    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-02', 'expiry': '2026-12-04', 'underlying': 76.33, 'atm_strike': 76.5, 'atm_iv': 0.0"
   },
   {
     "name": "yf_fx.panel",
     "available": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "2840 observations"
+    "detail": "2841 observations"
   },
   {
     "name": "finra.trace",
