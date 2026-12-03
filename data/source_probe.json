@@ -2,9 +2,9 @@
   {
     "name": "fred_ext.treasury_curve",
     "available": true,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "6610 observations"
+    "detail": "6612 observations"
   },
   {
     "name": "fred_ext.moodys",
@@ -16,9 +16,9 @@
   {
     "name": "fred_ext.tips",
     "available": true,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "6238 observations"
+    "detail": "6240 observations"
   },
   {
     "name": "fred_ext.macro_anchors",
@@ -30,30 +30,30 @@
   {
     "name": "fred_ext.regional_credit",
     "available": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "793 observations"
+    "detail": "794 observations"
   },
   {
     "name": "fred_ext.global_sovereign",
     "available": true,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "16935 observations"
+    "detail": "16937 observations"
   },
   {
     "name": "fred_ext.em_sector_credit",
     "available": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "793 observations"
+    "detail": "794 observations"
   },
   {
     "name": "fred_ext.inflation",
     "available": true,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "6238 observations"
+    "detail": "6240 observations"
   },
   {
     "name": "treasury_api.auctions",
@@ -79,9 +79,9 @@
   {
     "name": "ecb.corp_yields",
     "available": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "gap_days": null,
-    "detail": "5686 observations"
+    "detail": "5687 observations"
   },
   {
     "name": "world_bank.debt",
@@ -114,23 +114,23 @@
   {
     "name": "yf_futures.panel",
     "available": true,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "gap_days": null,
-    "detail": "2245 observations"
+    "detail": "2246 observations"
   },
   {
     "name": "yf_options.snapshot",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-02', 'expiry': '2026-12-04', 'underlying': 76.33, 'atm_strike': 76.5, 'atm_iv': 0.0"
+    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-03', 'expiry': '2026-12-11', 'underlying': 76.33, 'atm_strike': 76.5, 'atm_iv': 0.0"
   },
   {
     "name": "yf_fx.panel",
     "available": true,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "gap_days": null,
-    "detail": "2841 observations"
+    "detail": "2842 observations"
   },
   {
     "name": "finra.trace",
