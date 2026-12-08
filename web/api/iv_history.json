@@ -2805,6 +2805,17 @@
    "put_call_oi_ratio": 0,
    "atm_straddle_price": 2.28,
    "dte_days": 39
+  },
+  "2026-12-08": {
+   "ticker": "ANGL",
+   "as_of": "2026-12-08",
+   "expiry": "2027-01-15",
+   "underlying": 26.75,
+   "atm_strike": 28,
+   "atm_iv": 0.5214891601562499,
+   "put_call_oi_ratio": 0,
+   "atm_straddle_price": 2.28,
+   "dte_days": 38
   }
  },
  "JNK": {
