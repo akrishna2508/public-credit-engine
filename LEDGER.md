@@ -2077,3 +2077,36 @@ open_items after every run."
 - CONTEXT.md: §4 fourth-sweep bullet (universe 156 → 168, territory
   boundary, exclusions).
 - open_items.md: §6 session log entry.
+
+
+## 2026-12-09 — Restore the Portfolio & Hedging console
+
+### What was instructed
+
+1. Restore the missing hedging section in the live console.
+2. Investigate why the entire section disappeared and integrate it back into the application.
+
+### What was followed
+
+1. Restored the Portfolio & Hedging tab beside Map, its route, API, the single
+   option, futures overlay, collar and bond-contract workspace. Selecting a hedge
+   in the results now also updates the form.
+2. The November 17 Vercel CLI release came from local source. GitHub's production
+   branch lacked the feature and the next automated build superseded the CLI
+   release. Commit `f4ec92f` and Vercel deployment
+   `dpl_Ak6aXeUFT79GLbnnsx3CnaqQhEd8` correspond to the November 19 UTC
+   refresh. The restoration is based on the current production branch and adds
+   the feature source and tests there for future refreshes.
+
+### Verification
+
+Before restoration, Playwright found that `#/portfolio` activated Map, the tab
+was absent, and `/api/portfolio` returned 404. The restored source passes
+`node --test web/tests/*.test.mjs` (120 tests) and the Vite production build.
+Playwright verified the API, Map navigation, all three strategies, chart/form
+selection synchronization and the visible tab at a 390px viewport.
+
+### Docs touched
+
+context.md records the console and deployment integration. open_items.md tracks
+production verification.

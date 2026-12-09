@@ -1,0 +1,40 @@
+import {renderHedgeTerms} from './termsPanel.js';
+import * as echarts from 'echarts';
+import {names} from './engine.js';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const colors=['#5470c6','#91cc75','#fac858','#ee6666','#73c0de','#3ba272','#fc8452','#9a60b4','#ea7ccc'];
+const money=v=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(v);
+const constraints=s=>[!s.funded?'unfunded':'',!s.reserveMet?'cash reserve':'',!s.categoryMet?'group exposure':'',!s.maxWeightMet?'concentration':'',!s.premiumMet?'premium budget':'',!s.marginMet?'adverse mark budget':''].filter(Boolean).join(', ')||'Checks pass';
+export function movementCharts(root,result,instruments,selected=1,onHedge=()=>{}){
+ const a=result.analysis,hasPrimary=!!a.movement,hasReference=!!result.backtest;
+ if(!hasPrimary&&!hasReference){root.innerHTML=`<h2>Results unavailable</h2><p>${esc(a.warning)}</p><p>${esc(result.referenceWarning)}</p>`;return [];}
+ root.innerHTML=`<h2>Return movement</h2>${a.warning?`<p role="alert">${esc(a.warning)} ${hasReference?'Showing the latest backtest.':''}</p>`:''}<div class="pf-inputs"><label>Results<select id="pf-view">${hasPrimary?`<option value="selected">${a.plan.mode==='backtest'?'Latest backtest · no start date':'Selected portfolio window'}</option>`:''}${hasReference&&(a.plan.mode!=='backtest'||!hasPrimary)?'<option value="reference">Latest backtest · no start date</option>':''}</select></label><label>Hedge method<select id="pf-chart-hedge">${names.map((n,k)=>`<option value="${k}" ${k===selected?'selected':''}>${esc(n)}</option>`).join('')}</select></label></div><p id="pf-movement-period" class="pc-note"></p><p id="pf-average-note" class="pc-note"></p><div id="pf-window-summary" class="pf-table"></div><section id="pf-terms" class="pf-terms" aria-label="Hedge terms explained"></section><h3>Individual holdings</h3><p class="pc-note">Standalone compounded USD returns. Quantities affect the combined portfolio below; these item curves exclude portfolio rebalancing and fees.</p><div id="pf-items-chart" class="pf-chart"></div><h3>Selected hedge contribution</h3><p class="pc-note">Hedged equity minus unhedged equity, as percentage points of starting capital. Includes premiums, fees and differences in cash interest.</p><div id="pf-hedge-chart" class="pf-chart"></div><h3>Combined portfolio return</h3><p class="pc-note">Investment P&amp;L / initial capital, with nominal withdrawals added back. Includes cash and costs. Portfolio percentiles use whole scenarios; individual holding medians need not add up to the portfolio median.</p><div id="pf-total-chart" class="pf-chart"></div>`;
+ const charts=['pf-items-chart','pf-hedge-chart','pf-total-chart'].map(id=>echarts.init(root.querySelector('#'+id)));
+ function draw(){
+  const reference=root.querySelector('#pf-view').value==='reference',k=Number(root.querySelector('#pf-chart-hedge').value);
+  const m=reference?{...result.movement.historical,projected:false,observedMonths:result.settings.horizon}:a.movement,projected=m.projected;
+  const summaries=reference?result.checks:a.summary,origin=reference?result.dates[0]:a.plan.effectiveStart;
+  root.querySelector('#pf-movement-period').textContent=`${m.dates[0]} → ${m.dates.at(-1)} · ${m.dates.length-1} months. ${projected?`${m.observedMonths} historical + ${m.dates.length-1-m.observedMonths} VAR-projected months. Solid = history; dashed = projected median; dotted = pointwise 10th/90th percentiles. VAR fitted through ${a.plan.dataThrough}.${a.plan.leadMonths?' Forecast evolves '+a.plan.leadMonths+' months before entry; no portfolio return is earned before '+origin+'.':''}`:'Historical observations only; no VAR is used for this result.'} All hedge outcomes are theoretical. Monthly dates use the month-end on or before the requested start.`;
+  const average=result.historicalAverage;
+  root.querySelector('#pf-average-note').textContent=average?.count?`Average historical backtested return: arithmetic mean of ${average.count} completed ${average.horizon}-month windows, starting monthly, from ${average.windows[0].start} through ${average.windows.at(-1).end}. ${average.count===1?'Only one eligible window; this is not a multi-period average.':'Windows overlap and are not independent samples.'} Same selected quantities/settings and model costs; withdrawals added back. Each window has at least 24 prior calibration months. This retrospective benchmark uses available history through ${average.through}, may include periods after your chosen start, and is not an annualised return or forecast.${average.skippedWindows?' '+average.skippedWindows+' windows omitted for missing bill rates.':''}`:average?.unavailable||result.referenceWarning||'Historical average unavailable for this horizon.';
+  root.querySelector('#pf-window-summary').innerHTML=`<table><thead><tr><th>Strategy</th><th>${projected?'Median return':'Return'}</th><th>Average historical backtest · ${result.settings.horizon} months</th><th>${projected?'10th–90th return':'Investment P&L'}</th><th>${projected?'Median ending equity':'Time-weighted drawdown'}</th>${projected?'<th>Terminal loss probability</th><th>95% expected shortfall</th>':''}<th>Constraints</th></tr></thead><tbody>${summaries.map((s,i)=>`<tr><td>${esc(s.name)}</td><td>${(projected?s.returnBand[1]:s.returnPct).toFixed(2)}%</td><td data-average="${i}">${average?.count?average.strategies[i].averageReturnPct.toFixed(2)+'%'+(average.strategies[i].unfundedWindows?'<br><small>'+average.strategies[i].unfundedWindows+' unfunded model windows included</small>':''):'Unavailable'}</td><td>${projected?s.returnBand[0].toFixed(2)+'% to '+s.returnBand[2].toFixed(2)+'%':money(s.pnl)}</td><td>${projected?money(s.median):s.performanceDrawdownPct==null?'Unavailable':s.performanceDrawdownPct.toFixed(2)+'%'}</td>${projected?`<td>${(s.lossProbability*100).toFixed(1)}%</td><td>${money(s.expectedShortfall)}</td>`:''}<td>${esc(constraints(s))}${s.breach?' · loss threshold breached':''}</td></tr>`).join('')}</tbody></table><p class="pc-note">${projected?'Loss probability and shortfall refer to ending equity including withdrawals. Pointwise medians are not a single realisable path. Constraints are checked across all 300 scenarios.':'Constraints apply to the historical window shown.'}</p>`;
+  renderHedgeTerms(root.querySelector('#pf-terms'),reference?result.hedgeTerms:a.hedgeTerms,k);
+  const line=(name,data,color,style='solid')=>({name,type:'line',showSymbol:false,data,lineStyle:{type:style,color},itemStyle:{color}});
+  function curve(name,values,color,showBands=false){
+   if(!projected)return [line(name,values,color)];
+   const median=values.map(v=>v[1]),out=[];
+   if(m.observedMonths)out.push(line(name,median.map((v,t)=>t<=m.observedMonths?v:null),color));
+   out.push(line(name,median.map((v,t)=>t>=m.observedMonths?v:null),color,'dashed'));
+   if(showBands)for(const [label,index] of [['10th',0],['90th',2]])out.push(line(name+' · '+label,values.map((v,t)=>t>=m.observedMonths?v[index]:null),color,'dotted'));
+   return out;
+  }
+  const items=instruments.flatMap((s,i)=>curve(s.name,m.items[i],colors[i%colors.length]));
+  const hedge=curve(names[k],m.hedge[k],colors[k],true);
+  const total=[...curve('Unhedged',m.portfolio[0],colors[0],!k),...(k?curve(names[k],m.portfolio[k],colors[k],true):[])];
+  [items,hedge,total].forEach((series,i)=>{
+   if(projected)series[0].markLine={symbol:'none',label:{formatter:'VAR begins',position:'insideEndTop'},data:[{xAxis:m.dates[m.observedMonths]}],lineStyle:{color:'#888',type:'dashed'}};
+   charts[i].setOption({tooltip:{trigger:'axis'},legend:{type:'scroll',data:[...new Set(series.map(s=>s.name))]},grid:{left:65,right:20,top:65,bottom:60},xAxis:{type:'category',data:m.dates},yAxis:{type:'value',name:i===1?'Contribution (pp)':'Return (%)',scale:true},dataZoom:[{type:'inside'},{type:'slider',height:15}],series},{notMerge:true});
+  });onHedge(k);
+ }
+ root.querySelector('#pf-view').onchange=draw;root.querySelector('#pf-chart-hedge').onchange=draw;draw();return charts;
+}

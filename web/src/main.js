@@ -16,10 +16,13 @@ import { render as renderSignals } from "./pages/signals.js";
 import { render as renderDrivers } from "./pages/drivers.js";
 import { render as renderRecommend } from "./pages/recommend.js";
 
+import { render as renderPortfolio } from './pages/portfolio.js';
+
 initTheme();
 installAuditHandle();
 
 const PAGES = {
+  portfolio: { el: "page-portfolio", render: renderPortfolio },
   map: { el: "page-map", render: renderMap },
   opportunities: { el: "page-opportunities", render: renderOpportunities },
   forecast: { el: "page-forecast", render: renderForecast },

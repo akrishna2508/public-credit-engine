@@ -39,6 +39,7 @@ const MIME = {
 };
 
 const handlers = {
+  "/api/portfolio": () => import("../api/portfolio.js").then((m) => m.default),
   "/api/atlas": () => import("../api/atlas.js").then((m) => m.default),
   "/api/returns": () => import("../api/returns.js").then((m) => m.default),
   "/api/history": () => import("../api/history.js").then((m) => m.default),

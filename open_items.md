@@ -568,3 +568,12 @@ and each is surfaced in the payload or on the page rather than hidden.
 - Cross-checked during the sweep that the system's other premiums (PB
   discounts, friction, EL) are as documented in CONTEXT §6 — no further
   uncalibrated premium constants found.
+
+### 2026-12-09 — Portfolio & Hedging deployment regression
+
+- ROOT CAUSE: the November CLI release contained local source that the GitHub
+  production branch lacked. The next daily refresh deployed that branch and
+  replaced the console with a build missing the route and its API.
+- RESTORED: production-branch source now includes the portfolio route, API,
+  three hedge strategies, bond-contract workspace and tests. The production
+  build and desktop and mobile browser checks passed locally.

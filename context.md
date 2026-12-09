@@ -814,3 +814,16 @@ Rules:
 - "Done" claims must carry the evidence (test name / command) in LEDGER.md.
 - Append-only: never rewrite history in LEDGER.md; corrections are new
   entries, not edits to old ones.
+
+
+### Portfolio & Hedging deployment — 2026-12-09
+
+The Portfolio & Hedging tab sits next to Map and routes to `#/portfolio`. The
+page uses `/api/portfolio` for the instrument catalogue, monthly research
+inputs, Treasury curve and auction data. The portfolio comparison includes the
+single option, futures overlay and collar alongside the bond-contract workspace.
+Choosing a strategy in the results updates the form and research export.
+
+GitHub's production branch carries the page, API, analytics and tests together.
+The daily data refresh triggers a Vercel build from that branch, so the hedging
+source must be on the branch for the next automated deployment to include it.

@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {curveYield,bondMark,bondReplay} from '../src/portfolio/bondReplay.js';
+import {treasuryCashflows} from '../src/portfolio/treasury.js';
+const near=(a,b,t=1e-7)=>assert.ok(Math.abs(a-b)<t,`${a} != ${b}`);
+const s={cusip:'TEST',issue:'2024-01-15',maturity:'2027-01-15',firstCoupon:'2024-07-15',coupon:4,price:100,accrued:0,yield:4,minFace:100,increment:100};
+const flows=treasuryCashflows(s,10000).flows;
+test('bond mark reconciles issue price and coupon detachment exactly',()=>{near(bondMark(flows,s.issue,4),10000);const before=bondMark(flows,'2024-07-14',4),after=bondMark(flows,'2024-07-15',4);assert.ok(Math.abs(before-after-200)<2);near(bondMark(flows,s.maturity,4),0);});
+test('curve interpolation bounded and exact at knots',()=>{near(curveYield([[1,2],[5,4]],3),3);near(curveYield([[1,2],[5,4]],5),4);assert.throws(()=>curveYield([[1,2]],.5),/extrapolation/);});
+const dates=Array.from({length:180},(_,i)=>new Date(Date.UTC(2023,8,1+i)).toISOString().slice(0,10));
+const series=['DGS3MO','DGS1','DGS2','DGS5','DGS7','DGS10','DGS20','DGS30'].map(id=>({id,rows:dates.map(date=>({date,v:4}))}));
+test('constant yields generate coupon carry; fixed DV01 hedge has zero cash and buffer',()=>{const r=bondReplay(s,10000,series,'2024-02-20');near(r.rows[0].unhedged,10000);assert.ok(r.unhedgedPnl>0);near(r.unhedgedPnl,r.hedgedPnl);near(r.buffer,0);});
+test('hedge pays when rates rise; calibration cannot read later changes',()=>{const a=bondReplay(s,10000,series,'2024-02-20'),b=structuredClone(series);b.forEach(x=>x.rows.forEach(r=>{if(r.date>s.issue)r.v+=.5}));const r=bondReplay(s,10000,b,'2024-02-20');near(a.buffer,r.buffer);near(a.initialDV01,r.initialDV01);near(r.rows.at(-1).variationCumulative,r.initialDV01*50);assert.ok(r.hedgedPnl>r.unhedgedPnl);});
+test('source gaps, insufficient training and out-of-range end fail closed',()=>{assert.throws(()=>bondReplay(s,10000,series,s.issue));const gap=structuredClone(series);gap.forEach(x=>x.rows=x.rows.filter(r=>r.date<'2024-02-01'||r.date>'2024-02-15'));assert.throws(()=>bondReplay(s,10000,gap,'2024-02-20'),/gap/);assert.throws(()=>bondReplay(s,10000,series.map(x=>({...x,rows:x.rows.slice(-40)})),'2024-02-20'),/65/);});
+test('malformed curve knots and repeated observations are rejected',()=>{assert.throws(()=>curveYield([[1,2],[1,3]],1),/duplicate/);assert.throws(()=>curveYield([[1,NaN]],1),/Invalid/);const bad=structuredClone(series);bad[0].rows.push(bad[0].rows[0]);assert.throws(()=>bondReplay(s,10000,bad,'2024-02-20'),/unsorted/);assert.throws(()=>bondReplay(s,10000,series,'2024-02-30'),/Choose/);});
+test('exact 30-year calendar maturity fits the longest observed tenor',()=>{const long={...s,issue:'2024-01-15',maturity:'2054-01-15'};const r=bondReplay(long,10000,series,'2024-02-20');assert.ok(r.rows.length>1);assert.ok(Number.isFinite(r.hedgedPnl));});

@@ -486,8 +486,8 @@ export async function usYieldSeries({ fredId, treasuryLabel, start = "2005-01-01
 /* Yahoo v8 chart + v7 options (server-side; no SDK, no auth)          */
 /* ------------------------------------------------------------------ */
 
-export async function yahooChart(symbol, { range = "15y", interval = "1d" } = {}) {
-  const cached = await cachedRows("yahoo", `${symbol}|${interval}`, CACHE_TTL.YAHOO_CHART, async () => {
+export async function yahooChart(symbol, { range = "15y", interval = "1d", adjusted = false, cacheScope = "" } = {}) {
+  const cached = await cachedRows("yahoo", `${symbol}|${interval}${adjusted ? "|adjusted" : ""}${cacheScope ? "|" + cacheScope : ""}`, CACHE_TTL.YAHOO_CHART, async () => {
     const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=${range}&interval=${interval}&events=div%2Csplit`;
     const r = await fetchWithRetry(url, {
       headers: { "User-Agent": UA, Accept: "application/json" },
@@ -499,7 +499,8 @@ export async function yahooChart(symbol, { range = "15y", interval = "1d" } = {}
       const j = await r.json();
       const res = j?.chart?.result?.[0];
       if (!res || !res.timestamp) return { unavailable: `Yahoo ${symbol}: empty payload` };
-      const closes = res.indicators?.quote?.[0]?.close || [];
+      const closes = adjusted ? res.indicators?.adjclose?.[0]?.adjclose : res.indicators?.quote?.[0]?.close;
+      if (!closes?.length) return { unavailable: `Yahoo ${symbol}: requested price basis unavailable` };
       const out = [];
       for (let i = 0; i < res.timestamp.length; i++) {
         const v = closes[i];

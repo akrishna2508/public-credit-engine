@@ -438,3 +438,32 @@ select.pc-btn { appearance: none; padding-right: 26px;
 }
 .pc-chip:hover { border-color: var(--border-strong); color: var(--text-main); }
 .pc-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+/* Portfolio research: existing cards/tokens, responsive inputs and overflow tables. */
+.pf-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:20px 0}
+.pf-inputs label,.pf-holding label{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.pf-inputs [hidden]{display:none}
+.pf-horizon-presets{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pf-horizon-presets span{font-size:13px;margin-right:8px}
+#pf-period{padding:14px;background:var(--pc-surface,#f4f6fa);border-left:3px solid #5470c6;font-size:14px;line-height:1.6}
+.pf-inputs small{font-size:11px;line-height:1.5;opacity:.7}
+#page-portfolio input,#page-portfolio select{padding:9px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:inherit;max-width:100%;min-width:0}
+#page-portfolio button{padding:9px 14px;margin:6px;border:1px solid var(--border);border-radius:6px;cursor:pointer;background:var(--bg);color:inherit}
+#page-portfolio button:disabled{opacity:.5;cursor:default}
+.pf-holding{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.pf-chart{height:350px;width:100%}.pf-table{overflow:auto}.pf-table td,.pf-table th{padding:10px;text-align:left;white-space:nowrap}
+#pf-message{padding:16px;white-space:pre-wrap}
+.pf-terms{margin:24px 0;padding:20px;border:1px solid var(--border-subtle,#dce2ea);border-radius:12px}
+.pf-term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:18px 0}
+.pf-term{padding:14px;border:1px solid var(--border-subtle,#dce2ea);border-radius:8px}
+.pf-term dt,.pf-term-definitions dt{font-weight:650;font-size:13px;margin-bottom:8px}
+.pf-term dd{margin:0}.pf-term dd strong{display:block;font-size:19px;overflow-wrap:anywhere}
+.pf-term p,.pf-terms>p,.pf-terms details{font-size:13px;line-height:1.65}
+.pf-terms details{margin-top:16px}.pf-terms summary{cursor:pointer;font-weight:650}
+.pf-term-definitions dd{margin:0 0 14px}
+.pc-brand{flex:1;overflow:hidden}.pc-nav{overflow-x:auto;min-width:0}.pc-nav a{flex-shrink:0}
+@media(max-width:700px){.pc-header-inner{flex-wrap:wrap}.pc-brand{flex-basis:100%}.pc-brand-sub{display:none}.pc-nav{margin-left:0;max-width:100%}.pc-header-right{margin-left:auto}}
+#page-portfolio input,#page-portfolio select,#page-portfolio button{background:var(--bg-card)}
+
+/* Contract cashflows and independent option overlays */
+.fi-workspace{margin-top:20px;min-width:0}.fi-workspace .pf-inputs{margin:12px 0}.fi-workspace label{min-width:0}.fi-workspace input,.fi-workspace select{max-width:100%;box-sizing:border-box}.fi-bond,.fi-option-edit{padding:14px;border:1px solid var(--line,#d8dce3);border-radius:10px;margin:10px 0}.fi-workspace fieldset label{display:block;margin:8px 0}.fi-workspace .pf-table{max-width:100%;overflow-x:auto}.fi-workspace .pf-table th,.fi-workspace .pf-table td{white-space:normal;min-width:105px}.fi-workspace button{margin:4px}.fi-workspace [hidden]{display:none!important}
