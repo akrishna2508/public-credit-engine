@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "schema": "per-country instrument grid; heat = unweighted mean of available 1m price-return proxies (bonds + equity leg). Spec legs: term structure (2y/5y/10y/30y + 2s10s), real yield (US T10YIE breakeven only), CDS proxy, RV_30d per country ETF, IV/VRP/ATM-straddle yield (accrued chains), index-futures basis (ES/NQ), SOFR implied rate",
  "regions": {
   "americas": 0.447,
@@ -72,28 +72,28 @@
      },
      "ZT=F": {
       "as_of": "2026-12-11",
-      "last": 102.03515625,
-      "mom_21d": 0.0012649494020238183
+      "last": 101.93359375,
+      "mom_21d": 0.0002683226004294159
      },
      "ZF=F": {
       "as_of": "2026-12-11",
-      "last": 104.875,
-      "mom_21d": 0.005467755224327853
+      "last": 104.7578125,
+      "mom_21d": 0.004344243876863052
      },
      "ZN=F": {
       "as_of": "2026-12-11",
-      "last": 106.84375,
-      "mom_21d": 0.00766283524904221
+      "last": 106.734375,
+      "mom_21d": 0.006631299734747964
      },
      "ZB=F": {
       "as_of": "2026-12-11",
-      "last": 108.40625,
-      "mom_21d": 0.01255107997664906
+      "last": 107.875,
+      "mom_21d": 0.007589025102159974
      },
      "UB=F": {
       "as_of": "2026-12-11",
-      "last": 110.03125,
-      "mom_21d": 0.013237410071942346
+      "last": 109.65625,
+      "mom_21d": 0.009784172661870594
      },
      "SR3=F": {
       "as_of": "2026-12-11",
@@ -107,69 +107,69 @@
     "options": {
      "HYG": {
       "obs_days": 20,
-      "atm_iv_last": 0.0606,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.0574,
+      "atm_iv_last": 0.0654,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.0629,
       "straddle_price_usd": 0.56,
       "rv_30d": 0.0405,
-      "vrp": 0.0201,
-      "iv_z": -0.961,
-      "put_call_oi_ratio": 2.5855
+      "vrp": 0.0249,
+      "iv_z": -0.785,
+      "put_call_oi_ratio": 2.5854
      },
      "LQD": {
       "obs_days": 20,
-      "atm_iv_last": 0.0723,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.0508,
-      "straddle_price_usd": 0.39,
+      "atm_iv_last": 0.0962,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.0542,
+      "straddle_price_usd": 0.51,
       "rv_30d": 0.0553,
-      "vrp": 0.017,
-      "iv_z": -1.008,
-      "put_call_oi_ratio": 71.7308
+      "vrp": 0.0409,
+      "iv_z": -0.709,
+      "put_call_oi_ratio": 0.2453
      },
      "TLT": {
       "obs_days": 20,
-      "atm_iv_last": 0.0679,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.0793,
-      "straddle_price_usd": 0.48,
+      "atm_iv_last": 0.1021,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.1012,
+      "straddle_price_usd": 0.75,
       "rv_30d": 0.1134,
-      "vrp": -0.0455,
-      "iv_z": -1.747,
-      "put_call_oi_ratio": 0.8766
+      "vrp": -0.0113,
+      "iv_z": -0.321,
+      "put_call_oi_ratio": 0.3071
      },
      "EMB": {
       "obs_days": 20,
-      "atm_iv_last": 0.6064,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.1394,
+      "atm_iv_last": 0.6553,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.1527,
       "straddle_price_usd": 1.61,
       "rv_30d": 0.0683,
-      "vrp": 0.5381,
-      "iv_z": 3.107,
+      "vrp": 0.587,
+      "iv_z": 2.714,
       "put_call_oi_ratio": 26.7456
      },
      "ANGL": {
       "obs_days": 20,
-      "atm_iv_last": 0.5518,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.2794,
+      "atm_iv_last": 0.5596,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.2836,
       "straddle_price_usd": 2.28,
       "rv_30d": 0.053,
-      "vrp": 0.4988,
-      "iv_z": -1.695,
+      "vrp": 0.5066,
+      "iv_z": -1.456,
       "put_call_oi_ratio": 0.0
      },
      "JNK": {
       "obs_days": 20,
-      "atm_iv_last": 0.3269,
-      "as_of": "2026-12-12",
-      "straddle_yield_ann": 0.1027,
+      "atm_iv_last": 0.353,
+      "as_of": "2026-12-13",
+      "straddle_yield_ann": 0.1125,
       "straddle_price_usd": 1.2,
       "rv_30d": 0.0418,
-      "vrp": 0.2851,
-      "iv_z": 3.074,
-      "put_call_oi_ratio": 164.3952
+      "vrp": 0.3112,
+      "iv_z": 2.779,
+      "put_call_oi_ratio": 165.7317
      }
     }
    },

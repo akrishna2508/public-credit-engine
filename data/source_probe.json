@@ -85,10 +85,10 @@
   },
   {
     "name": "world_bank.debt",
-    "available": false,
+    "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.worldbank.org/v2/country/all/indicator/DT.DOD.DECT.CD?format=json&per_page=20000&date=2010%3A2026"
+    "detail": "4256 observations"
   },
   {
     "name": "world_bank.credit_gap_proxy",
@@ -109,7 +109,7 @@
     "available": false,
     "as_of": null,
     "gap_days": null,
-    "detail": "SourceUnavailable: bcb UNAVAILABLE: selic fetch failed: 502 Server Error: Bad Gateway for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados/ultimos?formato=json | fix: BCB SGS is free/keyless (api.bcb.gov.br"
+    "detail": "SourceUnavailable: bcb UNAVAILABLE: selic fetch failed: 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados/ultimos?formato=json | fix: BCB SGS is free/keyless (api.bc"
   },
   {
     "name": "yf_futures.panel",
@@ -123,7 +123,7 @@
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-12', 'expiry': '2026-12-18', 'underlying': 76.12, 'atm_strike': 76.0, 'atm_iv': 0.0"
+    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-13', 'expiry': '2026-12-18', 'underlying': 76.12, 'atm_strike': 76.0, 'atm_iv': 0.0"
   },
   {
     "name": "yf_fx.panel",
