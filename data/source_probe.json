@@ -106,38 +106,38 @@
   },
   {
     "name": "bcb.selic",
-    "available": false,
-    "as_of": null,
+    "available": true,
+    "as_of": "2026-12-01",
     "gap_days": null,
-    "detail": "SourceUnavailable: bcb UNAVAILABLE: selic fetch failed: 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados/ultimos?formato=json | fix: BCB SGS is free/keyless (api.bc"
+    "detail": "1 observations"
   },
   {
     "name": "yf_futures.panel",
     "available": true,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "gap_days": null,
-    "detail": "2252 observations"
+    "detail": "2253 observations"
   },
   {
     "name": "yf_options.snapshot",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-13', 'expiry': '2026-12-18', 'underlying': 76.12, 'atm_strike': 76.0, 'atm_iv': 0.0"
+    "detail": "[{'ticker': 'ANGL', 'as_of': '2026-12-14', 'expiry': '2027-01-15', 'underlying': 26.74, 'atm_strike': 28.0, 'atm_iv': 0."
   },
   {
     "name": "yf_fx.panel",
     "available": true,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "gap_days": null,
-    "detail": "2848 observations"
+    "detail": "2849 observations"
   },
   {
     "name": "finra.trace",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "3064 observations"
+    "detail": "3060 observations"
   },
   {
     "name": "optional.alpaca",
