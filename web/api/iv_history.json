@@ -666,6 +666,17 @@
    "put_call_oi_ratio": 30.1958,
    "atm_straddle_price": 0.27,
    "dte_days": 4
+  },
+  "2026-12-21": {
+   "ticker": "HYG",
+   "as_of": "2026-12-21",
+   "expiry": "2026-12-24",
+   "underlying": 76.04,
+   "atm_strike": 76,
+   "atm_iv": 0.125985302734375,
+   "put_call_oi_ratio": 30.1958,
+   "atm_straddle_price": 0.27,
+   "dte_days": 3
   }
  },
  "LQD": {
@@ -1335,6 +1346,17 @@
    "put_call_oi_ratio": 0.4324,
    "atm_straddle_price": 0.83,
    "dte_days": 3
+  },
+  "2026-12-21": {
+   "ticker": "LQD",
+   "as_of": "2026-12-21",
+   "expiry": "2026-12-23",
+   "underlying": 103.2,
+   "atm_strike": 104,
+   "atm_iv": 0.11036045898437499,
+   "put_call_oi_ratio": 0.4324,
+   "atm_straddle_price": 0.83,
+   "dte_days": 2
   }
  },
  "TLT": {
@@ -2004,6 +2026,17 @@
    "put_call_oi_ratio": 0.991,
    "atm_straddle_price": 0.69,
    "dte_days": 3
+  },
+  "2026-12-21": {
+   "ticker": "TLT",
+   "as_of": "2026-12-21",
+   "expiry": "2026-12-23",
+   "underlying": 80.34,
+   "atm_strike": 80.5,
+   "atm_iv": 0.12207909179687501,
+   "put_call_oi_ratio": 0.991,
+   "atm_straddle_price": 0.69,
+   "dte_days": 2
   }
  },
  "EMB": {
@@ -2695,6 +2728,17 @@
    "put_call_oi_ratio": 12.0455,
    "atm_straddle_price": 2.55,
    "dte_days": 26
+  },
+  "2026-12-21": {
+   "ticker": "EMB",
+   "as_of": "2026-12-21",
+   "expiry": "2027-01-15",
+   "underlying": 89.72,
+   "atm_strike": 89.75,
+   "atm_iv": 0.14283083740234376,
+   "put_call_oi_ratio": 12.0455,
+   "atm_straddle_price": 2.55,
+   "dte_days": 25
   }
  },
  "ANGL": {
@@ -3267,6 +3311,17 @@
    "put_call_oi_ratio": 0,
    "atm_straddle_price": 2.28,
    "dte_days": 26
+  },
+  "2026-12-21": {
+   "ticker": "ANGL",
+   "as_of": "2026-12-21",
+   "expiry": "2027-01-15",
+   "underlying": 26.89,
+   "atm_strike": 28,
+   "atm_iv": 0.6171913281250001,
+   "put_call_oi_ratio": 0,
+   "atm_straddle_price": 2.28,
+   "dte_days": 25
   }
  },
  "JNK": {
@@ -3918,6 +3973,17 @@
    "put_call_oi_ratio": 0.1754,
    "atm_straddle_price": null,
    "dte_days": 26
+  },
+  "2026-12-21": {
+   "ticker": "JNK",
+   "as_of": "2026-12-21",
+   "expiry": "2027-01-15",
+   "underlying": 91.51,
+   "atm_strike": 92,
+   "atm_iv": 0.07886663330078125,
+   "put_call_oi_ratio": 0.1754,
+   "atm_straddle_price": null,
+   "dte_days": 25
   }
  }
 }
