@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "schema": "per-country instrument grid; heat = unweighted mean of available 1m price-return proxies (bonds + equity leg). Spec legs: term structure (2y/5y/10y/30y + 2s10s), real yield (US T10YIE breakeven only), CDS proxy, RV_30d per country ETF, IV/VRP/ATM-straddle yield (accrued chains), index-futures basis (ES/NQ), SOFR implied rate",
  "regions": {
   "americas": 0.09,
@@ -17,7 +17,7 @@
     "bonds": {
      "notes": "10Y benchmark government bond yield \u2014 US 10Y Treasury (FRED DGS10 + same-day Treasury par-yield; month-end for changes/z)",
      "yield_pct": 5.02,
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "yield_chg_bps": {
       "1": 9.0,
       "3": -27.0,
@@ -32,8 +32,8 @@
      "note": "US is the base country; corporate CDS proxy = ICE OAS in spreads.py (no free CDS series exist anywhere)"
     },
     "yield_spreads": {
-     "2s10s_bps": 16.0,
-     "2s10s_z": -2.004,
+     "2s10s_bps": 17.0,
+     "2s10s_z": -1.918,
      "vs_us_10y_bps": 0.0
     },
     "equity_etf": {
@@ -43,130 +43,128 @@
      "ret_12m_pct": null
     },
     "bond_curve": {
-     "2y_pct": 4.86,
+     "2y_pct": 4.85,
      "5y_pct": 4.86,
      "10y_pct": 5.02,
      "30y_pct": 5.41,
-     "real_10y_pct": 2.87,
-     "breakeven_10y_pct": 2.15,
-     "2s10s_bps": 16.0
+     "real_10y_pct": 2.86,
+     "breakeven_10y_pct": 2.16,
+     "2s10s_bps": 17.0
     },
     "futures": {
      "ES=F/^GSPC": {
       "status": "ok",
-      "as_of": "2026-12-21",
-      "future_last": 7423.5,
-      "spot_last": 7349.16,
-      "dte_days": 25,
-      "basis_ann": 0.1477,
+      "as_of": "2026-12-22",
+      "future_last": 7373.5,
+      "spot_last": 7318.07,
+      "dte_days": 24,
+      "basis_ann": 0.1152,
       "note": "CME third-Friday expiry rule; annualized basis yield = (F-S)/S * 365/DTE (heatmap spec \u00a73.4)"
      },
      "NQ=F/^NDX": {
       "status": "ok",
-      "as_of": "2026-12-21",
-      "future_last": 28173.75,
-      "spot_last": 27897.92,
-      "dte_days": 25,
-      "basis_ann": 0.1444,
+      "as_of": "2026-12-22",
+      "future_last": 27729.25,
+      "spot_last": 27528.26,
+      "dte_days": 24,
+      "basis_ann": 0.111,
       "note": "CME third-Friday expiry rule; annualized basis yield = (F-S)/S * 365/DTE (heatmap spec \u00a73.4)"
      },
      "ZT=F": {
-      "as_of": "2026-12-21",
-      "last": 101.72265625,
-      "mom_21d": -0.0021840754080773017
+      "as_of": "2026-12-22",
+      "last": 101.75,
+      "mom_21d": -0.004813937495224296
      },
      "ZF=F": {
-      "as_of": "2026-12-21",
-      "last": 104.21875,
-      "mom_21d": -0.0009735639931102158
+      "as_of": "2026-12-22",
+      "last": 104.2421875,
+      "mom_21d": -0.007291124172308594
      },
      "ZN=F": {
-      "as_of": "2026-12-21",
-      "last": 105.921875,
-      "mom_21d": 0.00044273907910263866
+      "as_of": "2026-12-22",
+      "last": 105.90625,
+      "mom_21d": -0.008774495466510657
      },
      "ZB=F": {
-      "as_of": "2026-12-21",
-      "last": 105.96875,
-      "mom_21d": -0.0029403116730373213
+      "as_of": "2026-12-22",
+      "last": 105.75,
+      "mom_21d": -0.017421602787456414
      },
      "UB=F": {
-      "as_of": "2026-12-21",
-      "last": 107.375,
-      "mom_21d": -0.0034802784222738303
+      "as_of": "2026-12-22",
+      "last": 107.09375,
+      "mom_21d": -0.020577307802229217
      },
      "SR3=F": {
-      "as_of": "2026-12-21",
-      "last": 95.36499786376953
+      "as_of": "2026-12-22",
+      "last": 95.37000274658203
      }
     },
     "irf_spreads": {
-     "sofr_implied_3m_bps": 463.5,
+     "sofr_implied_3m_bps": 463.0,
      "note": "back-month SOFR contracts are not listed on yfinance (404 verified 2026-08-10); strip slope UNAVAILABLE"
     },
     "options": {
      "HYG": {
       "obs_days": 20,
-      "atm_iv_last": 0.1621,
-      "as_of": "2026-12-22",
-      "straddle_yield_ann": 0.0461,
-      "straddle_price_usd": 0.26,
+      "atm_iv_last": 0.0684,
+      "as_of": "2026-12-23",
+      "straddle_yield_ann": 0.0372,
+      "straddle_price_usd": 0.42,
       "rv_30d": 0.035,
-      "vrp": 0.1271,
-      "iv_z": 2.129,
-      "put_call_oi_ratio": 12.9376
+      "vrp": 0.0334,
+      "iv_z": -0.404,
+      "put_call_oi_ratio": 54.1381
      },
      "LQD": {
       "obs_days": 20,
-      "atm_iv_last": 0.1299,
-      "as_of": "2026-12-22",
-      "straddle_yield_ann": 0.08,
-      "straddle_price_usd": 0.61,
+      "atm_iv_last": 0.0752,
+      "as_of": "2026-12-23",
       "rv_30d": 0.053,
-      "vrp": 0.0769,
-      "iv_z": 0.069,
-      "put_call_oi_ratio": 51.1322
+      "vrp": 0.0222,
+      "iv_z": -0.533,
+      "put_call_oi_ratio": 0.0
      },
      "TLT": {
       "obs_days": 20,
-      "atm_iv_last": 0.1172,
-      "as_of": "2026-12-22",
-      "straddle_yield_ann": 0.0997,
-      "straddle_price_usd": 0.59,
+      "atm_iv_last": 0.0874,
+      "as_of": "2026-12-23",
+      "straddle_yield_ann": 0.0598,
+      "straddle_price_usd": 0.56,
       "rv_30d": 0.119,
-      "vrp": -0.0018,
-      "iv_z": 0.754,
-      "put_call_oi_ratio": 0.3174
+      "vrp": -0.0316,
+      "iv_z": -0.75,
+      "put_call_oi_ratio": 1.0866
      },
      "EMB": {
       "obs_days": 20,
-      "atm_iv_last": 0.1419,
-      "as_of": "2026-12-22",
-      "straddle_yield_ann": 0.0722,
+      "atm_iv_last": 0.1655,
+      "as_of": "2026-12-23",
+      "straddle_yield_ann": 0.0737,
       "straddle_price_usd": 1.66,
       "rv_30d": 0.0593,
-      "vrp": 0.0826,
-      "iv_z": -0.431,
-      "put_call_oi_ratio": 12.0455
+      "vrp": 0.1062,
+      "iv_z": -0.355,
+      "put_call_oi_ratio": 12.033
      },
      "ANGL": {
       "obs_days": 20,
-      "atm_iv_last": 0.6182,
-      "as_of": "2026-12-22",
-      "straddle_yield_ann": 0.3298,
+      "atm_iv_last": 0.6387,
+      "as_of": "2026-12-23",
+      "straddle_yield_ann": 0.3369,
       "straddle_price_usd": 2.28,
       "rv_30d": 0.0481,
-      "vrp": 0.5701,
-      "iv_z": -0.286,
+      "vrp": 0.5906,
+      "iv_z": -0.058,
       "put_call_oi_ratio": 0.0
      },
      "JNK": {
       "obs_days": 20,
-      "atm_iv_last": 0.1157,
-      "as_of": "2026-12-22",
+      "atm_iv_last": 0.1217,
+      "as_of": "2026-12-23",
       "rv_30d": 0.0371,
-      "vrp": 0.0786,
-      "iv_z": -0.304,
+      "vrp": 0.0846,
+      "iv_z": -0.262,
       "put_call_oi_ratio": 0.1789
      }
     }
@@ -619,29 +617,29 @@
    "name": "Euro Area",
    "iso": "EZ",
    "region": "europe",
-   "heat": 1.487,
+   "heat": 0.892,
    "instruments": {
     "bonds": {
-     "yield_pct": 3.235,
+     "yield_pct": 3.256,
      "source": "ECB AAA 10Y (daily)",
      "yield_chg_bps": {
-      "1": -17.5,
-      "3": -29.44,
-      "12": 28.64
+      "1": -10.49,
+      "3": -21.8,
+      "12": 27.56
      },
      "curve": {
-      "1y_pct": 2.955,
-      "2y_pct": 2.969,
-      "5y_pct": 2.971,
-      "10y_pct": 3.235,
-      "30y_pct": 3.617,
-      "2s10s_bps": 26.6,
+      "1y_pct": 2.958,
+      "2y_pct": 2.981,
+      "5y_pct": 2.997,
+      "10y_pct": 3.256,
+      "30y_pct": 3.643,
+      "2s10s_bps": 27.5,
       "note": "real yield UNAVAILABLE: no free euro-area breakeven series"
      }
     },
     "yield_spreads": {
-     "2s10s_bps": 26.6,
-     "2s10s_z": -1.86
+     "2s10s_bps": 27.49,
+     "2s10s_z": -1.81
     },
     "cds": {
      "status": "UNAVAILABLE"
