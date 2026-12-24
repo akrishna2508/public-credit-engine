@@ -1,6 +1,6 @@
 {
  "status": "OK",
- "generated": "2026-12-23T02:09:50.365Z",
+ "generated": "2026-12-24T02:27:08.579Z",
  "schema": "signals.v1",
  "features": [
   {
@@ -11,7 +11,7 @@
    "live": true,
    "status": "live",
    "progress": {
-    "accrued": 66,
+    "accrued": 67,
     "needed": 20
    },
    "goLiveDate": null,
@@ -80,7 +80,7 @@
   }
  ],
  "snapshot": {
-  "lastDate": "2026-12-23",
+  "lastDate": "2026-12-24",
   "source": "api/iv_history.json (refreshed daily by the accrual daemon via npm run seed)"
  }
 }
