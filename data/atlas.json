@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "schema": "per-country instrument grid; heat = unweighted mean of available 1m price-return proxies (bonds + equity leg). Spec legs: term structure (2y/5y/10y/30y + 2s10s), real yield (US T10YIE breakeven only), CDS proxy, RV_30d per country ETF, IV/VRP/ATM-straddle yield (accrued chains), index-futures basis (ES/NQ), SOFR implied rate",
  "regions": {
   "americas": 0.033,
@@ -72,18 +72,18 @@
      },
      "ZT=F": {
       "as_of": "2026-12-24",
-      "last": 101.7421875,
-      "mom_21d": -0.0040151428243662135
+      "last": 101.890625,
+      "mom_21d": -0.0025620435165003563
      },
      "ZF=F": {
       "as_of": "2026-12-24",
-      "last": 104.25,
-      "mom_21d": -0.00692118776512618
+      "last": 104.4296875,
+      "mom_21d": -0.005209496167299266
      },
      "ZN=F": {
       "as_of": "2026-12-24",
-      "last": 105.921875,
-      "mom_21d": -0.008773212457961699
+      "last": 105.890625,
+      "mom_21d": -0.009065652873227026
      },
      "ZB=F": {
       "as_of": "2026-12-24",
@@ -107,66 +107,66 @@
     "options": {
      "HYG": {
       "obs_days": 20,
-      "atm_iv_last": 0.0654,
-      "as_of": "2026-12-25",
-      "straddle_yield_ann": 0.045,
-      "straddle_price_usd": 0.44,
+      "atm_iv_last": 0.0288,
+      "as_of": "2026-12-26",
+      "straddle_yield_ann": 0.0448,
+      "straddle_price_usd": 0.4,
       "rv_30d": 0.0312,
-      "vrp": 0.0342,
-      "iv_z": -0.531,
+      "vrp": -0.0024,
+      "iv_z": -1.416,
       "put_call_oi_ratio": 52.4854
      },
      "LQD": {
       "obs_days": 20,
-      "atm_iv_last": 0.0508,
-      "as_of": "2026-12-25",
-      "rv_30d": 0.0483,
-      "vrp": 0.0025,
-      "iv_z": -0.753,
+      "atm_iv_last": 0.0606,
+      "as_of": "2026-12-26",
+      "rv_30d": 0.0482,
+      "vrp": 0.0124,
+      "iv_z": -0.612,
       "put_call_oi_ratio": 0.0
      },
      "TLT": {
       "obs_days": 20,
-      "atm_iv_last": 0.0576,
-      "as_of": "2026-12-25",
-      "straddle_yield_ann": 0.0594,
-      "straddle_price_usd": 0.43,
-      "rv_30d": 0.1129,
-      "vrp": -0.0553,
-      "iv_z": -1.809,
+      "atm_iv_last": 0.0781,
+      "as_of": "2026-12-26",
+      "straddle_yield_ann": 0.061,
+      "straddle_price_usd": 0.36,
+      "rv_30d": 0.1132,
+      "vrp": -0.0351,
+      "iv_z": -0.839,
       "put_call_oi_ratio": 1.0158
      },
      "EMB": {
       "obs_days": 20,
-      "atm_iv_last": 0.5701,
-      "as_of": "2026-12-25",
-      "straddle_yield_ann": 0.4705,
+      "atm_iv_last": 0.5835,
+      "as_of": "2026-12-26",
+      "straddle_yield_ann": 0.482,
       "straddle_price_usd": 10.15,
-      "rv_30d": 0.0541,
-      "vrp": 0.516,
-      "iv_z": 1.195,
+      "rv_30d": 0.054,
+      "vrp": 0.5295,
+      "iv_z": 1.129,
       "put_call_oi_ratio": 12.0082
      },
      "ANGL": {
       "obs_days": 20,
-      "atm_iv_last": 0.6523,
-      "as_of": "2026-12-25",
-      "straddle_yield_ann": 0.353,
+      "atm_iv_last": 0.668,
+      "as_of": "2026-12-26",
+      "straddle_yield_ann": 0.3607,
       "straddle_price_usd": 2.28,
-      "rv_30d": 0.045,
-      "vrp": 0.6073,
-      "iv_z": 0.234,
+      "rv_30d": 0.0454,
+      "vrp": 0.6226,
+      "iv_z": 0.541,
       "put_call_oi_ratio": 0.0
      },
      "JNK": {
       "obs_days": 20,
-      "atm_iv_last": 0.1008,
-      "as_of": "2026-12-25",
-      "straddle_yield_ann": 0.0731,
+      "atm_iv_last": 0.1033,
+      "as_of": "2026-12-26",
+      "straddle_yield_ann": 0.0747,
       "straddle_price_usd": 1.6,
       "rv_30d": 0.0343,
-      "vrp": 0.0665,
-      "iv_z": -0.463,
+      "vrp": 0.069,
+      "iv_z": -0.456,
       "put_call_oi_ratio": 0.1789
      }
     }

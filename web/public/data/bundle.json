@@ -1,6 +1,6 @@
 {
  "status": "OK",
- "generated": "2026-12-25T02:17:25.052Z",
+ "generated": "2026-12-26T02:06:32.516Z",
  "schema": "atlas.v2",
  "heatDefinition": "1-month total-return proxy in USD: the unweighted mean of the available legs — sovereign bond price proxy converted to USD, country equity ETF return, regional EM corporate credit carry, the fallen-angel ETF proxy, and, for markets with no free sovereign curve, the currency return against the dollar. Green means positive compensation over the last month, red negative.",
  "countries": {
@@ -10,7 +10,7 @@
    "iso3": "USA",
    "region": "namerica",
    "regionLabel": "North America",
-   "heat": 0.028,
+   "heat": 0.595,
    "heatLegs": [
     {
      "leg": "bond",
@@ -18,11 +18,11 @@
     },
     {
      "leg": "equity",
-     "value": 1.68
+     "value": 2.98
     },
     {
      "leg": "fallen_angel",
-     "value": -0.66
+     "value": -0.26
     }
    ],
    "heatBasis": "unweighted mean of 3 live 1-month USD return proxies: bond, equity, fallen_angel",
@@ -51,11 +51,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "SPY",
-     "last": 734.4400024414062,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 1.68,
-     "ret_3m_pct": -4.27,
-     "ret_12m_pct": 7.24,
+     "last": 740.22998046875,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.98,
+     "ret_3m_pct": -4.03,
+     "ret_12m_pct": 7.6,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -67,12 +67,12 @@
      "ticker": "ANGL",
      "label": "VanEck Fallen Angel High Yield Bond ETF (ANGL) — US fallen-angel market",
      "quote_ccy": "USD",
-     "last": 26.93000030517578,
-     "asOf": "2026-12-23",
-     "ret_1m_local_pct": -0.66,
-     "ret_1m_usd_pct": -0.66,
-     "ret_3m_usd_pct": -4.47,
-     "ret_12m_usd_pct": -8.46,
+     "last": 27,
+     "asOf": "2026-12-24",
+     "ret_1m_local_pct": -0.26,
+     "ret_1m_usd_pct": -0.26,
+     "ret_3m_usd_pct": -4.09,
+     "ret_12m_usd_pct": -8.29,
      "note": "VanEck Fallen Angel High Yield Bond ETF (ANGL) — US fallen-angel market. Regional proxy — not country-specific. USD-quoted — the return already embeds the currency."
     },
     "sovereign_spread": {
@@ -103,15 +103,15 @@
    "iso3": "CAN",
    "region": "namerica",
    "regionLabel": "North America",
-   "heat": 1.753,
+   "heat": 1.765,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": 0.875
+     "value": 0.53
     },
     {
      "leg": "equity",
-     "value": 2.63
+     "value": 3
     }
    ],
    "heatBasis": "unweighted mean of 2 live 1-month USD return proxies: bond, equity",
@@ -130,28 +130,28 @@
      "yield_z": 1.408,
      "bond_price_1m_pct": 1.29,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": 0.875,
+     "bond_price_1m_usd_pct": 0.53,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "USDCAD=X",
      "currency": "CAD",
-     "quote": 1.4332000017166138,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.41,
-     "ret_3m_pct": -0.36,
-     "ret_12m_pct": -3.82,
+     "quote": 1.4341000318527222,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -0.75,
+     "ret_3m_pct": -0.86,
+     "ret_12m_pct": -4.45,
      "note": "CAD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
      "status": "OK",
      "label": "EWC",
-     "last": 57.689998626708984,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 2.63,
-     "ret_3m_pct": -2.94,
-     "ret_12m_pct": 6.5,
+     "last": 58.09000015258789,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 3,
+     "ret_3m_pct": -2.52,
+     "ret_12m_pct": 6.51,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -190,7 +190,7 @@
    "iso3": "MEX",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -1.006,
+   "heat": -0.543,
    "heatLegs": [
     {
      "leg": "bond",
@@ -198,7 +198,7 @@
     },
     {
      "leg": "equity",
-     "value": -2.32
+     "value": -0.93
     },
     {
      "leg": "credit",
@@ -238,11 +238,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWW",
-     "last": 71.05000305175781,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -2.32,
-     "ret_3m_pct": -2.01,
-     "ret_12m_pct": 1.57,
+     "last": 71.22000122070312,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.93,
+     "ret_3m_pct": -2.89,
+     "ret_12m_pct": 0.25,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -287,11 +287,11 @@
    "iso3": "BRA",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": 1.763,
+   "heat": 1.808,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 3.39
+     "value": 3.48
     },
     {
      "leg": "credit",
@@ -318,11 +318,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWZ",
-     "last": 30.229999542236328,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 3.39,
-     "ret_3m_pct": -18.1,
-     "ret_12m_pct": -2.39,
+     "last": 30.31999969482422,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 3.48,
+     "ret_3m_pct": -17.65,
+     "ret_12m_pct": -4.2,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -365,7 +365,7 @@
    "iso3": "CHL",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": 1.142,
+   "heat": 2.059,
    "heatLegs": [
     {
      "leg": "bond",
@@ -373,7 +373,7 @@
     },
     {
      "leg": "equity",
-     "value": 0.7
+     "value": 3.45
     },
     {
      "leg": "credit",
@@ -413,11 +413,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "ECH",
-     "last": 34.4900016784668,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 0.7,
-     "ret_3m_pct": -11.5,
-     "ret_12m_pct": -13.32,
+     "last": 34.5099983215332,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 3.45,
+     "ret_3m_pct": -11.6,
+     "ret_12m_pct": -13.55,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -549,11 +549,11 @@
    "iso3": "PER",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.237,
+   "heat": 1.368,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -0.61
+     "value": 2.6
     },
     {
      "leg": "credit",
@@ -580,11 +580,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EPU",
-     "last": 73.75,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -0.61,
-     "ret_3m_pct": -18.67,
-     "ret_12m_pct": 2.32,
+     "last": 74.12000274658203,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.6,
+     "ret_3m_pct": -18.5,
+     "ret_12m_pct": 1.84,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -627,11 +627,11 @@
    "iso3": "ARG",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": 4.573,
+   "heat": 5.783,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 9.01
+     "value": 11.43
     },
     {
      "leg": "credit",
@@ -658,11 +658,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "ARGT",
-     "last": 73.43000030517578,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 9.01,
-     "ret_3m_pct": -18.02,
-     "ret_12m_pct": -19.89,
+     "last": 73.88999938964844,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 11.43,
+     "ret_3m_pct": -16.6,
+     "ret_12m_pct": -19.71,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -1476,11 +1476,11 @@
    "iso3": "NIC",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.34,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.34
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -1494,10 +1494,10 @@
      "symbol": "USDNIO=X",
      "currency": "NIO",
      "quote": 36.624298095703125,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.34,
-     "ret_3m_pct": -0.04,
-     "ret_12m_pct": -0.71,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
+     "ret_3m_pct": -2.61,
+     "ret_12m_pct": -0.67,
      "note": "NIO return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -1724,11 +1724,11 @@
    "iso3": "BRB",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -2.52,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -2.52
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -1742,10 +1742,10 @@
      "symbol": "USDBBD=X",
      "currency": "BBD",
      "quote": 2,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -2.52,
-     "ret_3m_pct": -2.48,
-     "ret_12m_pct": -1.43,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
+     "ret_3m_pct": -2.39,
+     "ret_12m_pct": -1.4,
      "note": "BBD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -1972,11 +1972,11 @@
    "iso3": "ATG",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.44,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.44
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -1990,8 +1990,8 @@
      "symbol": "USDXCD=X",
      "currency": "XCD",
      "quote": 2.700000047683716,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.44,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
      "ret_3m_pct": -0.44,
      "ret_12m_pct": -0.44,
      "note": "XCD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
@@ -2034,11 +2034,11 @@
    "iso3": "DMA",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.44,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.44
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -2052,8 +2052,8 @@
      "symbol": "USDXCD=X",
      "currency": "XCD",
      "quote": 2.700000047683716,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.44,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
      "ret_3m_pct": -0.44,
      "ret_12m_pct": -0.44,
      "note": "XCD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
@@ -2096,11 +2096,11 @@
    "iso3": "GRD",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.44,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.44
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -2114,8 +2114,8 @@
      "symbol": "USDXCD=X",
      "currency": "XCD",
      "quote": 2.700000047683716,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.44,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
      "ret_3m_pct": -0.44,
      "ret_12m_pct": -0.44,
      "note": "XCD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
@@ -2158,11 +2158,11 @@
    "iso3": "LCA",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.44,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.44
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -2176,8 +2176,8 @@
      "symbol": "USDXCD=X",
      "currency": "XCD",
      "quote": 2.700000047683716,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.44,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
      "ret_3m_pct": -0.44,
      "ret_12m_pct": -0.44,
      "note": "XCD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
@@ -2220,11 +2220,11 @@
    "iso3": "VCT",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.44,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.44
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -2238,8 +2238,8 @@
      "symbol": "USDXCD=X",
      "currency": "XCD",
      "quote": 2.700000047683716,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.44,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
      "ret_3m_pct": -0.44,
      "ret_12m_pct": -0.44,
      "note": "XCD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
@@ -2282,11 +2282,11 @@
    "iso3": "CUB",
    "region": "latam",
    "regionLabel": "Latin America",
-   "heat": -0.09,
+   "heat": 0,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.09
+     "value": 0
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -2300,10 +2300,10 @@
      "symbol": "USDCUP=X",
      "currency": "CUP",
      "quote": 24,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.09,
-     "ret_3m_pct": -0.15,
-     "ret_12m_pct": -0.15,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": 0,
+     "ret_3m_pct": -0.07,
+     "ret_12m_pct": -0.12,
      "note": "CUP return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -2344,7 +2344,7 @@
    "iso3": "DEU",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": 0.11,
+   "heat": 0.583,
    "heatLegs": [
     {
      "leg": "bond",
@@ -2352,7 +2352,7 @@
     },
     {
      "leg": "equity",
-     "value": 1.5
+     "value": 2.92
     },
     {
      "leg": "fallen_angel",
@@ -2392,11 +2392,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWG",
-     "last": 40.689998626708984,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 1.5,
-     "ret_3m_pct": -2.82,
-     "ret_12m_pct": -3.9,
+     "last": 41.2400016784668,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.92,
+     "ret_3m_pct": -2.41,
+     "ret_12m_pct": -2.83,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -2444,7 +2444,7 @@
    "iso3": "FRA",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.018,
+   "heat": 0.152,
    "heatLegs": [
     {
      "leg": "bond",
@@ -2452,7 +2452,7 @@
     },
     {
      "leg": "equity",
-     "value": 1.42
+     "value": 1.93
     },
     {
      "leg": "fallen_angel",
@@ -2492,11 +2492,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWQ",
-     "last": 42.2400016784668,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 1.42,
-     "ret_3m_pct": -3.39,
-     "ret_12m_pct": -6.05,
+     "last": 42.83000183105469,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 1.93,
+     "ret_3m_pct": -2.33,
+     "ret_12m_pct": -4.61,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -2544,7 +2544,7 @@
    "iso3": "ITA",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -1.291,
+   "heat": -0.561,
    "heatLegs": [
     {
      "leg": "bond",
@@ -2552,7 +2552,7 @@
     },
     {
      "leg": "equity",
-     "value": 0.93
+     "value": 3.12
     },
     {
      "leg": "fallen_angel",
@@ -2592,11 +2592,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWI",
-     "last": 55.560001373291016,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 0.93,
-     "ret_3m_pct": -7.31,
-     "ret_12m_pct": 2.43,
+     "last": 56.540000915527344,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 3.12,
+     "ret_3m_pct": -6.39,
+     "ret_12m_pct": 3.93,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -2644,7 +2644,7 @@
    "iso3": "ESP",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.652,
+   "heat": -0.362,
    "heatLegs": [
     {
      "leg": "bond",
@@ -2652,7 +2652,7 @@
     },
     {
      "leg": "equity",
-     "value": -1.31
+     "value": -0.44
     },
     {
      "leg": "fallen_angel",
@@ -2692,11 +2692,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWP",
-     "last": 55.709999084472656,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -1.31,
-     "ret_3m_pct": -8.34,
-     "ret_12m_pct": 3.88,
+     "last": 56.31999969482422,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.44,
+     "ret_3m_pct": -7.97,
+     "ret_12m_pct": 4.68,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -2744,7 +2744,7 @@
    "iso3": "NLD",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.353,
+   "heat": 0.264,
    "heatLegs": [
     {
      "leg": "bond",
@@ -2752,7 +2752,7 @@
     },
     {
      "leg": "equity",
-     "value": 0.87
+     "value": 2.72
     },
     {
      "leg": "fallen_angel",
@@ -2792,11 +2792,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWN",
-     "last": 61.349998474121094,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 0.87,
-     "ret_3m_pct": -9.11,
-     "ret_12m_pct": 7.61,
+     "last": 61.970001220703125,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.72,
+     "ret_3m_pct": -8.88,
+     "ret_12m_pct": 9.03,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -3294,7 +3294,7 @@
    "iso3": "GRC",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -2.192,
+   "heat": -1.628,
    "heatLegs": [
     {
      "leg": "bond",
@@ -3302,7 +3302,7 @@
     },
     {
      "leg": "equity",
-     "value": -6.23
+     "value": -4.54
     },
     {
      "leg": "fallen_angel",
@@ -3342,11 +3342,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "GREK",
-     "last": 72.51000213623047,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -6.23,
-     "ret_3m_pct": -12.58,
-     "ret_12m_pct": 6.02,
+     "last": 73.31999969482422,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -4.54,
+     "ret_3m_pct": -13.54,
+     "ret_12m_pct": 7.49,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -3664,7 +3664,7 @@
    "iso3": "GBR",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.806,
+   "heat": -0.809,
    "heatLegs": [
     {
      "leg": "bond",
@@ -3672,11 +3672,11 @@
     },
     {
      "leg": "equity",
-     "value": 1.3
+     "value": 1.44
     },
     {
      "leg": "fallen_angel",
-     "value": -2.911
+     "value": -3.058
     }
    ],
    "heatBasis": "unweighted mean of 3 live 1-month USD return proxies: bond, equity, fallen_angel",
@@ -3712,11 +3712,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWU",
-     "last": 46.11000061035156,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 1.3,
-     "ret_3m_pct": -2.23,
-     "ret_12m_pct": 5.3,
+     "last": 46.529998779296875,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 1.44,
+     "ret_3m_pct": -1.67,
+     "ret_12m_pct": 5.8,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -3728,12 +3728,12 @@
      "ticker": "GFA.L",
      "label": "VanEck Global Fallen Angel High Yield Bond UCITS ETF (GFA.L) — GBP-quoted global fallen-angel market",
      "quote_ccy": "GBP",
-     "last": 72.11499786376953,
-     "asOf": "2026-12-23",
-     "ret_1m_local_pct": -0.94,
-     "ret_1m_usd_pct": -2.911,
-     "ret_3m_usd_pct": -5.793,
-     "ret_12m_usd_pct": -3.019,
+     "last": 72.33999633789062,
+     "asOf": "2026-12-24",
+     "ret_1m_local_pct": -1.09,
+     "ret_1m_usd_pct": -3.058,
+     "ret_3m_usd_pct": -5.077,
+     "ret_12m_usd_pct": -3,
      "note": "VanEck Global Fallen Angel High Yield Bond UCITS ETF (GFA.L) — GBP-quoted global fallen-angel market. Regional proxy — not country-specific. Foreign-quoted, converted to USD with the 1M FX move."
     },
     "sovereign_spread": {
@@ -3764,7 +3764,7 @@
    "iso3": "CHE",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -1.269,
+   "heat": -1.235,
    "heatLegs": [
     {
      "leg": "bond",
@@ -3772,7 +3772,7 @@
     },
     {
      "leg": "equity",
-     "value": -0.48
+     "value": -0.38
     },
     {
      "leg": "fallen_angel",
@@ -3812,11 +3812,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWL",
-     "last": 62.56999969482422,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -0.48,
-     "ret_3m_pct": 3.52,
-     "ret_12m_pct": 4.41,
+     "last": 63.310001373291016,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.38,
+     "ret_3m_pct": 4.37,
+     "ret_12m_pct": 4.82,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -3864,11 +3864,11 @@
    "iso3": "NOR",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": 0.694,
+   "heat": 0.622,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": 1.097
+     "value": 0.954
     },
     {
      "leg": "fallen_angel",
@@ -3891,18 +3891,18 @@
      "yield_z": 1.454,
      "bond_price_1m_pct": 2.232,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": 1.097,
+     "bond_price_1m_usd_pct": 0.954,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "USDNOK=X",
      "currency": "NOK",
-     "quote": 9.944620132446289,
-     "asOf": "2026-12-24",
-     "ret_1m_pct": -1.11,
-     "ret_3m_pct": -3.91,
-     "ret_12m_pct": 0.49,
+     "quote": 9.94320011138916,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -1.25,
+     "ret_3m_pct": -3.76,
+     "ret_12m_pct": 0.22,
      "note": "NOK return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -3954,11 +3954,11 @@
    "iso3": "SWE",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.034,
+   "heat": -0.136,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": -0.359
+     "value": -0.562
     },
     {
      "leg": "fallen_angel",
@@ -3981,18 +3981,18 @@
      "yield_z": 1.639,
      "bond_price_1m_pct": 1.158,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": -0.359,
+     "bond_price_1m_usd_pct": -0.562,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "USDSEK=X",
      "currency": "SEK",
-     "quote": 10.46558952331543,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.5,
-     "ret_3m_pct": -4.1,
-     "ret_12m_pct": -12.91,
+     "quote": 10.496299743652344,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -1.7,
+     "ret_3m_pct": -5.09,
+     "ret_12m_pct": -14.23,
      "note": "SEK return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -4044,11 +4044,11 @@
    "iso3": "DNK",
    "region": "europe",
    "regionLabel": "Europe",
-   "heat": -0.332,
+   "heat": -0.272,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": -0.955
+     "value": -0.835
     },
     {
      "leg": "fallen_angel",
@@ -4071,18 +4071,18 @@
      "yield_z": 1.699,
      "bond_price_1m_pct": 0.502,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": -0.955,
+     "bond_price_1m_usd_pct": -0.835,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "USDDKK=X",
      "currency": "DKK",
-     "quote": 6.983399868011475,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.45,
-     "ret_3m_pct": -4.1,
-     "ret_12m_pct": -8.37,
+     "quote": 6.983799934387207,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -1.33,
+     "ret_3m_pct": -4.45,
+     "ret_12m_pct": -9.02,
      "note": "DKK return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -4529,7 +4529,7 @@
    "iso3": "POL",
    "region": "emeurope",
    "regionLabel": "Emerging Europe",
-   "heat": -1.24,
+   "heat": -0.34,
    "heatLegs": [
     {
      "leg": "bond",
@@ -4537,7 +4537,7 @@
     },
     {
      "leg": "equity",
-     "value": -3.53
+     "value": -0.83
     },
     {
      "leg": "credit",
@@ -4577,11 +4577,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EPOL",
-     "last": 40.130001068115234,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -3.53,
-     "ret_3m_pct": -10.26,
-     "ret_12m_pct": 14.01,
+     "last": 40.56999969482422,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.83,
+     "ret_3m_pct": -9.54,
+     "ret_12m_pct": 15.95,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -4800,11 +4800,11 @@
    "iso3": "TUR",
    "region": "emeurope",
    "regionLabel": "Emerging Europe",
-   "heat": -4.147,
+   "heat": -2.797,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -8.07
+     "value": -5.37
     },
     {
      "leg": "credit",
@@ -4831,11 +4831,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "TUR",
-     "last": 27.579999923706055,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -8.07,
-     "ret_3m_pct": -24.62,
-     "ret_12m_pct": -20.31,
+     "last": 27.84000015258789,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -5.37,
+     "ret_3m_pct": -23.47,
+     "ret_12m_pct": -20.05,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -6341,11 +6341,11 @@
    "iso3": "SAU",
    "region": "mideast",
    "regionLabel": "Middle East",
-   "heat": -1.772,
+   "heat": -1.578,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -3.32
+     "value": -2.93
     },
     {
      "leg": "credit",
@@ -6372,11 +6372,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "KSA",
-     "last": 33.790000915527344,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -3.32,
-     "ret_3m_pct": -8.4,
-     "ret_12m_pct": -7.55,
+     "last": 33.79999923706055,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -2.93,
+     "ret_3m_pct": -8.77,
+     "ret_12m_pct": -8.05,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -6419,11 +6419,11 @@
    "iso3": "ARE",
    "region": "mideast",
    "regionLabel": "Middle East",
-   "heat": 3.638,
+   "heat": 3.283,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 7.5
+     "value": 6.79
     },
     {
      "leg": "credit",
@@ -6450,11 +6450,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "UAE",
-     "last": 22.93000030517578,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 7.5,
-     "ret_3m_pct": 13.57,
-     "ret_12m_pct": 17.89,
+     "last": 23.110000610351562,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 6.79,
+     "ret_3m_pct": 14.18,
+     "ret_12m_pct": 18.15,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -6497,11 +6497,11 @@
    "iso3": "QAT",
    "region": "mideast",
    "regionLabel": "Middle East",
-   "heat": 2.768,
+   "heat": 2.593,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 5.76
+     "value": 5.41
     },
     {
      "leg": "credit",
@@ -6528,11 +6528,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "QAT",
-     "last": 18.645000457763672,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 5.76,
-     "ret_3m_pct": 11.11,
-     "ret_12m_pct": -1.04,
+     "last": 18.690000534057617,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 5.41,
+     "ret_3m_pct": 11.62,
+     "ret_12m_pct": -1.27,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -7141,15 +7141,15 @@
    "iso3": "ZAF",
    "region": "africa",
    "regionLabel": "Africa",
-   "heat": 0.889,
+   "heat": 1.408,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": -0.308
+     "value": -0.622
     },
     {
      "leg": "equity",
-     "value": 3.2
+     "value": 5.07
     },
     {
      "leg": "credit",
@@ -7172,28 +7172,28 @@
      "yield_z": -1.091,
      "bond_price_1m_pct": 1.53,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": -0.308,
+     "bond_price_1m_usd_pct": -0.622,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "USDZAR=X",
      "currency": "ZAR",
-     "quote": 17.73349952697754,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.81,
-     "ret_3m_pct": -6.71,
-     "ret_12m_pct": -9.07,
+     "quote": 17.733699798583984,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -2.12,
+     "ret_3m_pct": -7.04,
+     "ret_12m_pct": -9.52,
      "note": "ZAR return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
      "status": "OK",
      "label": "EZA",
-     "last": 60.95000076293945,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 3.2,
-     "ret_3m_pct": -7.51,
-     "ret_12m_pct": -11.4,
+     "last": 61.33000183105469,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 5.07,
+     "ret_3m_pct": -7.75,
+     "ret_12m_pct": -11.81,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -8318,11 +8318,11 @@
    "iso3": "DZA",
    "region": "africa",
    "regionLabel": "Africa",
-   "heat": -1.097,
+   "heat": -1.213,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -1.97
+     "value": -2.2
     },
     {
      "leg": "credit",
@@ -8339,11 +8339,11 @@
      "status": "OK",
      "symbol": "USDDZD=X",
      "currency": "DZD",
-     "quote": 139.3820037841797,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.97,
-     "ret_3m_pct": -4.37,
-     "ret_12m_pct": -7.07,
+     "quote": 139.36500549316406,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -2.2,
+     "ret_3m_pct": -3.87,
+     "ret_12m_pct": -6.94,
      "note": "DZD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
@@ -10622,7 +10622,7 @@
    "iso3": "JPN",
    "region": "asia",
    "regionLabel": "Developed Asia",
-   "heat": 1.366,
+   "heat": 1.541,
    "heatLegs": [
     {
      "leg": "bond",
@@ -10630,7 +10630,7 @@
     },
     {
      "leg": "equity",
-     "value": 3.38
+     "value": 3.73
     }
    ],
    "heatBasis": "unweighted mean of 2 live 1-month USD return proxies: bond, equity",
@@ -10666,11 +10666,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWJ",
-     "last": 89.83999633789062,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 3.38,
-     "ret_3m_pct": -6.23,
-     "ret_12m_pct": 11.66,
+     "last": 89.87000274658203,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 3.73,
+     "ret_3m_pct": -8.23,
+     "ret_12m_pct": 10.76,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -10709,7 +10709,7 @@
    "iso3": "KOR",
    "region": "asia",
    "regionLabel": "Developed Asia",
-   "heat": -1.388,
+   "heat": -0.354,
    "heatLegs": [
     {
      "leg": "bond",
@@ -10717,7 +10717,7 @@
     },
     {
      "leg": "equity",
-     "value": -6.17
+     "value": -3.07
     },
     {
      "leg": "credit",
@@ -10757,11 +10757,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWY",
-     "last": 127.33999633789062,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -6.17,
-     "ret_3m_pct": -30.24,
-     "ret_12m_pct": 38.79,
+     "last": 126.69000244140625,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -3.07,
+     "ret_3m_pct": -32.32,
+     "ret_12m_pct": 36.67,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -10806,11 +10806,11 @@
    "iso3": "SGP",
    "region": "asia",
    "regionLabel": "Developed Asia",
-   "heat": -2.69,
+   "heat": -1.92,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -5.2
+     "value": -3.66
     },
     {
      "leg": "credit",
@@ -10827,21 +10827,21 @@
      "status": "OK",
      "symbol": "USDSGD=X",
      "currency": "SGD",
-     "quote": 1.2991000413894653,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.47,
-     "ret_3m_pct": -1.41,
-     "ret_12m_pct": -1.06,
+     "quote": 1.298699975013733,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -0.38,
+     "ret_3m_pct": -1.47,
+     "ret_12m_pct": -1.43,
      "note": "SGD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
      "status": "OK",
      "label": "EWS",
-     "last": 26.959999084472656,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -5.2,
-     "ret_3m_pct": -18.97,
-     "ret_12m_pct": -1.53,
+     "last": 27.110000610351562,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -3.66,
+     "ret_3m_pct": -19.15,
+     "ret_12m_pct": -1.67,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -10884,11 +10884,11 @@
    "iso3": "TWN",
    "region": "asia",
    "regionLabel": "Developed Asia",
-   "heat": -7.57,
+   "heat": -5.47,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -14.96
+     "value": -10.76
     },
     {
      "leg": "credit",
@@ -10915,11 +10915,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWT",
-     "last": 75.01000213623047,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -14.96,
-     "ret_3m_pct": -33.67,
-     "ret_12m_pct": 21.02,
+     "last": 75.44999694824219,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -10.76,
+     "ret_3m_pct": -34.27,
+     "ret_12m_pct": 20.72,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -10962,11 +10962,11 @@
    "iso3": "HKG",
    "region": "asia",
    "regionLabel": "Developed Asia",
-   "heat": -0.695,
+   "heat": -0.56,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -1.21
+     "value": -0.94
     },
     {
      "leg": "credit",
@@ -10983,21 +10983,21 @@
      "status": "OK",
      "symbol": "USDHKD=X",
      "currency": "HKD",
-     "quote": 7.8383002281188965,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": 0,
-     "ret_3m_pct": 0.11,
-     "ret_12m_pct": -0.53,
+     "quote": 7.837699890136719,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -0.03,
+     "ret_3m_pct": 0.12,
+     "ret_12m_pct": -0.49,
      "note": "HKD return against the US dollar (quote inverted: Yahoo prints local units per USD)"
     },
     "equity_etf": {
      "status": "OK",
      "label": "EWH",
-     "last": 21.989999771118164,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -1.21,
-     "ret_3m_pct": -2.14,
-     "ret_12m_pct": 1.62,
+     "last": 22.139999389648438,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.94,
+     "ret_3m_pct": -0.54,
+     "ret_12m_pct": 1.98,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11040,15 +11040,15 @@
    "iso3": "AUS",
    "region": "apac",
    "regionLabel": "Asia-Pacific",
-   "heat": -0.073,
+   "heat": 0.162,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": 0.695
+     "value": 0.614
     },
     {
      "leg": "equity",
-     "value": -0.84
+     "value": -0.29
     }
    ],
    "heatBasis": "unweighted mean of 2 live 1-month USD return proxies: bond, equity",
@@ -11067,28 +11067,28 @@
      "yield_z": 1.563,
      "bond_price_1m_pct": 2.312,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": 0.695,
+     "bond_price_1m_usd_pct": 0.614,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "AUDUSD=X",
      "currency": "AUD",
-     "quote": 0.6518479585647583,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.58,
-     "ret_3m_pct": -6.29,
-     "ret_12m_pct": -3.5,
+     "quote": 0.6525711417198181,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -1.66,
+     "ret_3m_pct": -6.58,
+     "ret_12m_pct": -4.6,
      "note": "AUD return against the US dollar"
     },
     "equity_etf": {
      "status": "OK",
      "label": "EWA",
-     "last": 26.989999771118164,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -0.84,
-     "ret_3m_pct": -4.66,
-     "ret_12m_pct": 3.21,
+     "last": 27.209999084472656,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -0.29,
+     "ret_3m_pct": -4.29,
+     "ret_12m_pct": 2.25,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11127,11 +11127,11 @@
    "iso3": "NZL",
    "region": "apac",
    "regionLabel": "Asia-Pacific",
-   "heat": 1.527,
+   "heat": 1.353,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": 1.527
+     "value": 1.353
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: bond",
@@ -11150,18 +11150,18 @@
      "yield_z": 1.207,
      "bond_price_1m_pct": 1.955,
      "duration_assumed": 8.5,
-     "bond_price_1m_usd_pct": 1.527,
+     "bond_price_1m_usd_pct": 1.353,
      "usd_note": "local price proxy compounded with the 1-month currency move"
     },
     "fx": {
      "status": "OK",
      "symbol": "NZDUSD=X",
      "currency": "NZD",
-     "quote": 0.5391998291015625,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.42,
-     "ret_3m_pct": -3.49,
-     "ret_12m_pct": -7.64,
+     "quote": 0.5398985147476196,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -0.59,
+     "ret_3m_pct": -3.84,
+     "ret_12m_pct": -8.75,
      "note": "NZD return against the US dollar"
     },
     "equity_etf": {
@@ -11328,11 +11328,11 @@
    "iso3": "KIR",
    "region": "apac",
    "regionLabel": "Asia-Pacific",
-   "heat": -1.58,
+   "heat": -1.66,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -1.58
+     "value": -1.66
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -11345,11 +11345,11 @@
      "status": "OK",
      "symbol": "AUDUSD=X",
      "currency": "AUD",
-     "quote": 0.6518479585647583,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -1.58,
-     "ret_3m_pct": -6.29,
-     "ret_12m_pct": -3.5,
+     "quote": 0.6525711417198181,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -1.66,
+     "ret_3m_pct": -6.58,
+     "ret_12m_pct": -4.6,
      "note": "AUD return against the US dollar"
     },
     "equity_etf": {
@@ -11390,11 +11390,11 @@
    "iso3": "NIU",
    "region": "apac",
    "regionLabel": "Asia-Pacific",
-   "heat": -0.42,
+   "heat": -0.59,
    "heatLegs": [
     {
      "leg": "fx",
-     "value": -0.42
+     "value": -0.59
     }
    ],
    "heatBasis": "unweighted mean of 1 live 1-month USD return proxy: fx",
@@ -11407,11 +11407,11 @@
      "status": "OK",
      "symbol": "NZDUSD=X",
      "currency": "NZD",
-     "quote": 0.5391998291015625,
-     "asOf": "2026-12-25",
-     "ret_1m_pct": -0.42,
-     "ret_3m_pct": -3.49,
-     "ret_12m_pct": -7.64,
+     "quote": 0.5398985147476196,
+     "asOf": "2026-12-26",
+     "ret_1m_pct": -0.59,
+     "ret_3m_pct": -3.84,
+     "ret_12m_pct": -8.75,
      "note": "NZD return against the US dollar"
     },
     "equity_etf": {
@@ -11452,11 +11452,11 @@
    "iso3": "CHN",
    "region": "emasia",
    "regionLabel": "Emerging Asia",
-   "heat": 0.155,
+   "heat": 0.97,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 0.49
+     "value": 2.12
     },
     {
      "leg": "credit",
@@ -11483,11 +11483,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "MCHI",
-     "last": 47.290000915527344,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 0.49,
-     "ret_3m_pct": -10.47,
-     "ret_12m_pct": -22.34,
+     "last": 47.599998474121094,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.12,
+     "ret_3m_pct": -9.54,
+     "ret_12m_pct": -21.54,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11530,7 +11530,7 @@
    "iso3": "IND",
    "region": "emasia",
    "regionLabel": "Emerging Asia",
-   "heat": 0.217,
+   "heat": -0.366,
    "heatLegs": [
     {
      "leg": "bond",
@@ -11538,7 +11538,7 @@
     },
     {
      "leg": "equity",
-     "value": 0.23
+     "value": -1.52
     },
     {
      "leg": "credit",
@@ -11578,11 +11578,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "INDA",
-     "last": 52.2599983215332,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 0.23,
-     "ret_3m_pct": 9.88,
-     "ret_12m_pct": -3.56,
+     "last": 51.939998626708984,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -1.52,
+     "ret_3m_pct": 8.52,
+     "ret_12m_pct": -4.64,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11627,11 +11627,11 @@
    "iso3": "IDN",
    "region": "seasia",
    "regionLabel": "Southeast Asia",
-   "heat": -2.16,
+   "heat": -2.07,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -4.14
+     "value": -3.96
     },
     {
      "leg": "credit",
@@ -11658,11 +11658,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EIDO",
-     "last": 10.180000305175781,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -4.14,
-     "ret_3m_pct": -15.52,
-     "ret_12m_pct": -45.5,
+     "last": 10.1899995803833,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -3.96,
+     "ret_3m_pct": -15.08,
+     "ret_12m_pct": -45.1,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11705,11 +11705,11 @@
    "iso3": "THA",
    "region": "seasia",
    "regionLabel": "Southeast Asia",
-   "heat": -0.83,
+   "heat": 0.27,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -1.48
+     "value": 0.72
     },
     {
      "leg": "credit",
@@ -11736,11 +11736,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "THD",
-     "last": 65.02999877929688,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -1.48,
-     "ret_3m_pct": -11.4,
-     "ret_12m_pct": 7.12,
+     "last": 65.69999694824219,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 0.72,
+     "ret_3m_pct": -10.65,
+     "ret_12m_pct": 7.83,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11783,11 +11783,11 @@
    "iso3": "MYS",
    "region": "seasia",
    "regionLabel": "Southeast Asia",
-   "heat": -2.005,
+   "heat": -1.46,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -3.83
+     "value": -2.74
     },
     {
      "leg": "credit",
@@ -11814,11 +11814,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EWM",
-     "last": 24.579999923706055,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -3.83,
-     "ret_3m_pct": -11.39,
-     "ret_12m_pct": -10.32,
+     "last": 24.8700008392334,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -2.74,
+     "ret_3m_pct": -10.64,
+     "ret_12m_pct": -9.66,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11861,11 +11861,11 @@
    "iso3": "PHL",
    "region": "seasia",
    "regionLabel": "Southeast Asia",
-   "heat": 0.92,
+   "heat": 1.11,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": 2.02
+     "value": 2.4
     },
     {
      "leg": "credit",
@@ -11892,11 +11892,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "EPHE",
-     "last": 21.670000076293945,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": 2.02,
-     "ret_3m_pct": -5.45,
-     "ret_12m_pct": -13.18,
+     "last": 21.719999313354492,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": 2.4,
+     "ret_3m_pct": -6.98,
+     "ret_12m_pct": -12.88,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -11939,11 +11939,11 @@
    "iso3": "VNM",
    "region": "seasia",
    "regionLabel": "Southeast Asia",
-   "heat": -4.04,
+   "heat": -4.73,
    "heatLegs": [
     {
      "leg": "equity",
-     "value": -7.9
+     "value": -9.28
     },
     {
      "leg": "credit",
@@ -11970,11 +11970,11 @@
     "equity_etf": {
      "status": "OK",
      "label": "VNM",
-     "last": 15.390000343322754,
-     "asOf": "2026-12-23",
-     "ret_1m_pct": -7.9,
-     "ret_3m_pct": -10.58,
-     "ret_12m_pct": -17.3,
+     "last": 15.15999984741211,
+     "asOf": "2026-12-24",
+     "ret_1m_pct": -9.28,
+     "ret_3m_pct": -12.22,
+     "ret_12m_pct": -20.55,
      "note": "US/LN-listed country ETF — USD-denominated, so the currency move is already inside this return"
     },
     "credit": {
@@ -12646,15 +12646,15 @@
    "region": "europe",
    "regionLabel": "Europe",
    "aggregate": true,
-   "heat": -0.799,
+   "heat": -0.24,
    "heatLegs": [
     {
      "leg": "bond",
-     "value": -2.659
+     "value": -2.589
     },
     {
      "leg": "equity",
-     "value": 1.06
+     "value": 2.11
     }
    ],
    "heatBasis": "aggregate of the euro-area AAA curve and the EZU equity ETF — not a country",
@@ -12662,24 +12662,24 @@
     "bonds": {
      "status": "OK",
      "notes": "ECB euro-area AAA 10Y government curve (SDW, keyless)",
-     "yield_pct": 3.2798342713,
-     "asOf": "2026-12-22",
+     "yield_pct": 3.2953301081,
+     "asOf": "2026-12-23",
      "yield_chg_bps": {
-      "1": 2.4,
-      "3": 6.59,
-      "12": 1.48
+      "1": 1.55,
+      "3": 6,
+      "12": 3.95
      },
-     "yield_z": -0.221,
-     "bond_price_1m_pct": -0.204,
-     "bond_price_1m_usd_pct": -2.659,
+     "yield_z": -0.141,
+     "bond_price_1m_pct": -0.132,
+     "bond_price_1m_usd_pct": -2.589,
      "duration_assumed": 8.5
     },
     "equity_etf": {
      "status": "OK",
      "label": "EZU",
-     "ret_1m_pct": 1.06,
-     "ret_3m_pct": -6.04,
-     "ret_12m_pct": 0.17
+     "ret_1m_pct": 2.11,
+     "ret_3m_pct": -5.63,
+     "ret_12m_pct": 1.15
     },
     "credit": {
      "status": "UNAVAILABLE",
@@ -12687,7 +12687,7 @@
     },
     "sovereign_spread": {
      "status": "proxy",
-     "vs_us_10y_bps": -176.02,
+     "vs_us_10y_bps": -174.47,
      "note": "euro-area AAA 10Y minus the US 10Y"
     },
     "structural": {
@@ -12699,22 +12699,22 @@
  "regions": {
   "namerica": {
    "label": "North America",
-   "heat": 0.891,
+   "heat": 1.18,
    "countries": 2
   },
   "latam": {
    "label": "Latin America",
-   "heat": 0.016,
+   "heat": 0.319,
    "countries": 31
   },
   "europe": {
    "label": "Europe",
-   "heat": -0.796,
+   "heat": -0.681,
    "countries": 24
   },
   "emeurope": {
    "label": "Emerging Europe",
-   "heat": -1.218,
+   "heat": -1.1,
    "countries": 19
   },
   "centralasia": {
@@ -12724,32 +12724,32 @@
   },
   "mideast": {
    "label": "Middle East",
-   "heat": -0.08,
+   "heat": -0.108,
    "countries": 12
   },
   "africa": {
    "label": "Africa",
-   "heat": -1.042,
+   "heat": -1.033,
    "countries": 48
   },
   "asia": {
    "label": "Developed Asia",
-   "heat": -2.195,
+   "heat": -1.353,
    "countries": 5
   },
   "apac": {
    "label": "Asia-Pacific",
-   "heat": -0.054,
+   "heat": -0.086,
    "countries": 6
   },
   "emasia": {
    "label": "Emerging Asia",
-   "heat": -0.515,
+   "heat": -0.482,
    "countries": 7
   },
   "seasia": {
    "label": "Southeast Asia",
-   "heat": -1.334,
+   "heat": -1.197,
    "countries": 9
   }
  },
