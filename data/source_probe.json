@@ -2,9 +2,9 @@
   {
     "name": "fred_ext.treasury_curve",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
-    "detail": "6628 observations"
+    "detail": "6630 observations"
   },
   {
     "name": "fred_ext.moodys",
@@ -16,9 +16,9 @@
   {
     "name": "fred_ext.tips",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
-    "detail": "6256 observations"
+    "detail": "6258 observations"
   },
   {
     "name": "fred_ext.macro_anchors",
@@ -30,44 +30,44 @@
   {
     "name": "fred_ext.regional_credit",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
     "detail": "791 observations"
   },
   {
     "name": "fred_ext.global_sovereign",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
-    "detail": "16953 observations"
+    "detail": "16955 observations"
   },
   {
     "name": "fred_ext.em_sector_credit",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
     "detail": "791 observations"
   },
   {
     "name": "fred_ext.inflation",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
-    "detail": "6256 observations"
+    "detail": "6258 observations"
   },
   {
     "name": "treasury_api.auctions",
-    "available": false,
+    "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "SourceUnavailable: treasury_api UNAVAILABLE: request failed: 503 Server Error: Service Unavailable for url: https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?sort=-auction_d"
+    "detail": "25 observations"
   },
   {
     "name": "treasury_api.debt_to_penny",
-    "available": false,
+    "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "SourceUnavailable: treasury_api UNAVAILABLE: request failed: 503 Server Error: Service Unavailable for url: https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_dat"
+    "detail": "60 observations"
   },
   {
     "name": "cftc.cot",
@@ -79,9 +79,9 @@
   {
     "name": "ecb.corp_yields",
     "available": true,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "gap_days": null,
-    "detail": "5703 observations"
+    "detail": "5704 observations"
   },
   {
     "name": "world_bank.debt",
@@ -114,23 +114,23 @@
   {
     "name": "yf_futures.panel",
     "available": true,
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "gap_days": null,
-    "detail": "2262 observations"
+    "detail": "2263 observations"
   },
   {
     "name": "yf_options.snapshot",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-29', 'expiry': '2026-12-31', 'underlying': 76.29, 'atm_strike': 76.5, 'atm_iv': 0.0"
+    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-30', 'expiry': '2027-01-08', 'underlying': 76.29, 'atm_strike': 76.5, 'atm_iv': 0.0"
   },
   {
     "name": "yf_fx.panel",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "2859 observations"
+    "detail": "2860 observations"
   },
   {
     "name": "finra.trace",
