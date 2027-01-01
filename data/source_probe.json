@@ -2,9 +2,9 @@
   {
     "name": "fred_ext.treasury_curve",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "6631 observations"
+    "detail": "6632 observations"
   },
   {
     "name": "fred_ext.moodys",
@@ -16,9 +16,9 @@
   {
     "name": "fred_ext.tips",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "6259 observations"
+    "detail": "6260 observations"
   },
   {
     "name": "fred_ext.macro_anchors",
@@ -30,30 +30,30 @@
   {
     "name": "fred_ext.regional_credit",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "792 observations"
+    "detail": "791 observations"
   },
   {
     "name": "fred_ext.global_sovereign",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "16956 observations"
+    "detail": "16957 observations"
   },
   {
     "name": "fred_ext.em_sector_credit",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "792 observations"
+    "detail": "791 observations"
   },
   {
     "name": "fred_ext.inflation",
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "gap_days": null,
-    "detail": "6259 observations"
+    "detail": "6260 observations"
   },
   {
     "name": "treasury_api.auctions",
@@ -114,16 +114,16 @@
   {
     "name": "yf_futures.panel",
     "available": true,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "gap_days": null,
-    "detail": "2264 observations"
+    "detail": "2265 observations"
   },
   {
     "name": "yf_options.snapshot",
     "available": true,
     "as_of": null,
     "gap_days": null,
-    "detail": "[{'ticker': 'HYG', 'as_of': '2026-12-31', 'expiry': '2027-01-08', 'underlying': 76.28, 'atm_strike': 76.5, 'atm_iv': 0.0"
+    "detail": "[{'ticker': 'HYG', 'as_of': '2027-01-01', 'expiry': '2027-01-08', 'underlying': 76.08, 'atm_strike': 76.0, 'atm_iv': 0.0"
   },
   {
     "name": "yf_fx.panel",
